@@ -25,6 +25,7 @@ export const PageShell: React.FC<PageShellProps> = ({
 
   return (
     <div className={`page-shell ${compact ? 'site-shell-compact' : ''}`}>
+      <a className="skip-link" href="#main-content">Skip to main content</a>
       <Header />
       <motion.main
         variants={pageTransition}
@@ -32,6 +33,7 @@ export const PageShell: React.FC<PageShellProps> = ({
         animate="animate"
         exit="exit"
         id="main-content"
+        tabIndex={-1}
       >
         {children}
       </motion.main>
